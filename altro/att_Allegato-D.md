@@ -1,29 +1,41 @@
 ## Allegato D
 
-(legge 11 dicembre 1990, n. 379, art. 1)
+Elenco degli enti che gestiscono forme obbligatorie
 
-ELENCO DELLE CASSE DI PREVIDENZA E ASSISTENZA
-
-PER I LIBERI PROFESSIONISTI DI CUI ALL'Art. 70
+di previdenza in favore dei liberi professionisti
 
 1. Cassa nazionale del notariato.
 
-2. Cassa azionale di previdenza ed assistenza a favore degli avvocati e procuratori.
+2. Cassa nazionale di previdenza ed assistenza forense.
 
-3. Ente nazionale di previdenza e di assistenza farmacisti.
+3. Ente nazionale di previdenza ed assistenza farmacisti.
 
-4. Ente nazionale di previdenza e assistenza veterinari.
+4. Ente nazionale di previdenza ed assistenza veterinari.
 
-5. Ente nazionale di previdenza e assistenza medici.
+5. Ente nazionale di previdenza ed assistenza dei medici.
 
-6. Cassa nazionale di previdenza ed assistenza a favore dei geometri.
+6. Cassa nazionale di previdenza ed assistenza dei geometri liberi professionisti.
 
-7. Cassa di previdenza per l'assicurazione degli sportivi.
+7. Cassa nazionale di previdenza ed assistenza a favore dei dottori commercialisti.
 
-8. Cassa nazionale di previdenza ed assistenza a favore dei dottori commercialisti.
+8. Cassa nazionale di previdenza ed assistenza per gli ingegneri ed architetti liberi professionisti.
 
-9. Cassa nazionale di previdenza ed assistenza per gli ingegneri e gli architetti liberi professionisti.
+9. Cassa nazionale di previdenza ed assistenza a favore dei ragionieri e periti commerciali.
 
-10. Cassa nazionale di previdenza ed assistenza a favore dei ragionieri e periti commerciali.
+10. Ente nazionale di previdenza ed assistenza per i consulenti del lavoro.
 
-11. Ente nazionale di previdenza e assistenza per i consulenti del lavoro.
+11. Ente nazionale di previdenza ed assistenza per gli psicologi.
+
+12. Ente di previdenza dei periti industriali.
+
+13. Ente nazionale di previdenza ed assistenza a favore dei biologi.
+
+14. Cassa di previdenza ed assistenza a favore degli infermieri professionali, assistenti sanitarie e vigilatrici d'infanzia.
+
+15. Ente di previdenza ed assistenza pluricategoriale.
+
+16. Istituto nazionale di previdenza dei giornalisti italiani "G.
+
+Amendola", limitatamente alla gestione separata per i giornalisti professionisti.
+
+17. Ente nazionale di previdenza per gli addetti e gli impiegati in agricoltura, limitatamente alle gestioni separate dei periti agrari e degli agrotecnici.
