@@ -50,6 +50,7 @@
 - [Art. 40. · Riposi giornalieri del padre (legge 9 dicembre 1977, n. 903, art. 6-ter)](art-040.md)
 - [Art. 41. · Riposi per parti plurimi (legge 30 dicembre 1971, n. 1204, art. 10, comma 6)](art-041.md)
 - [Art. 42. · Riposi e permessi per i figli con handicap grave (legge 8 marzo 2000, n. 53, articoli 4, comma 4-bis, e 20)](art-042.md)
+- [Art. 42-bis. · (Assegnazione temporanea dei lavoratori dipendenti alle amministrazioni pubbliche)](art-042-bis.md)
 - [art. 43](art-043.md)
 - [art. 44](art-044.md)
 - [art. 45](art-045.md)
