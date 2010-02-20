@@ -5,7 +5,7 @@
 - [Capo I · Disposizioni generali](altro/chp_I.md)
 - [Art. 1. · Oggetto; (legge 30 dicembre 1971, n. 1204, art. 1, comma 5; legge 8 marzo 2000, n. 53, art. 17, comma 3)](art-001.md)
 - [Art. 2. · Definizioni (legge 30 dicembre 1971, n. 1204, articoli 1, comma 1, e 13)](art-002.md)
-- [Art. 3. · Divieto di discriminazione](art-003.md)
+- [Art. 3. · (Divieto di discriminazione)](art-003.md)
 - [art. 4](art-004.md)
 - [Art. 5. · Anticipazione del trattamento di fine rapporto (legge 8 marzo 2000, n. 53, art. 7)](art-005.md)
 - [Capo II · Tutela della salute della lavoratrice](altro/chp_II.md)
