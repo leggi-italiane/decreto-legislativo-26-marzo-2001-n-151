@@ -1,1 +1,1 @@
-## Capo XI · Lavoratrici autonome
+## Capo XI · Lavoratori autonomi
