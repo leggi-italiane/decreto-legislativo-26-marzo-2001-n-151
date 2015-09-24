@@ -1,4 +1,4 @@
-## Art. 16-bis. · (Rinvio e sospensione del congedo di maternita').
+## Art. 16-bis. · (Rinvio e sospensione del congedo di maternita')
 
 1. In caso di ricovero del neonato in una struttura pubblica o privata, la madre ha diritto di chiedere la sospensione del congedo di maternita' per il periodo di cui all'articolo 16, comma 1, lettere c) e d), e di godere del congedo, in tutto o in parte, dalla data di dimissione del bambino.
 
