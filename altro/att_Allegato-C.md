@@ -26,17 +26,25 @@ f) sollecitazioni termiche;
 
 g) movimenti e posizioni di lavoro, spostamenti, sia all'interno sia all'esterno dello stabilimento, fatica mentale e fisica e altri disagi fisici connessi all'attivita' svolta dalle lavoratrici di cui all'art. 1.
 
-2. Agenti biologici.
+2. Agenti biologici
 
-Agenti biologici dei gruppi di rischio da 2 a 4 ai sensi dell'art. 75 del decreto legislativo 19 settembre 1994, n. 626, e successive modificazioni ed integrazioni, nella misura in cui sia noto che tali agenti o le terapie che essi rendono necessarie mettono in pericolo la salute delle gestanti e del nascituro, sempreche' non figurino ancora nell'allegato II.
+Agenti biologici dei gruppi di rischio 2, 3 e 4 ai sensi dell'articolo 268, nonche' dell'Allegato XLVI del decreto legislativo 9 aprile 2008, n. 81, nella misura in cui sia noto che tali agenti o le terapie che essi rendono necessarie mettono in pericolo la salute delle gestanti e del nascituro, sempreche' non figurino nell'Allegato B della presente legge.
 
 3. Agenti chimici.
 
 Gli agenti chimici seguenti, nella misura in cui sia noto che mettono in pericolo la salute delle gestanti e del nascituro, sempreche' non figurino ancora nell'allegato II:
 
-a) sostanze etichettate R 40; R 45; R 46 e R 47 ai sensi della direttiva n. 67/548/CEE, purche' non figurino ancora nell'allegato II;
+a) sostanze e miscele che soddisfano i criteri di classificazione del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio in una o piu' delle seguenti classi di pericolo e categorie di pericolo con una o piu' delle seguenti indicazioni di pericolo, sempreche' non figurino ancora nell'Allegato B della presente legge:
 
-b) agenti chimici che figurano nell'allegato VIII del decreto legislativo 19 settembre 1994, n. 626, e successive modificazioni ed integrazioni;
+\- mutagenicita' sulle cellule germinali, categorie 1 A, 1 B o 2 (H340, H341),
+
+\- cancerogenicita', categorie 1 A, 1 B o 2 (H350, H350i, H351),
+
+\- tossicita' per la riproduzione, categorie 1 A, 1 B o 2 o la categoria aggiuntiva per gli effetti sull'allattamento o attraverso di essa (H360, H360D, H360FD, H360Fd, H360Df, H361, H361d, H361fd, H362),
+
+\- tossicita' specifica per organi bersaglio dopo esposizione singola, categorie 1 o 2 (H370, H371) ;
+
+b) agenti chimici che figurano nell'allegato XLII del decreto legislativo 9 aprile 2008, n. 81;
 
 c) mercurio e suoi derivati;
 
@@ -46,9 +54,9 @@ e) monossido di carbonio;
 
 f) agenti chimici pericolosi di comprovato assorbimento cutaneo.
 
-B. Processi.
+B. Processi
 
-Processi industriali che figurano nell'allegato VIII del decreto legislativo 19 settembre 1994, n. 626, e successive modificazioni ed integrazioni.
+Processi industriali che figurano nell'allegato XLII del decreto legislativo 9 aprile 2008, n. 81.
 
 C. Condizioni di lavoro.
 
