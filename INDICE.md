@@ -69,6 +69,7 @@
 - [Capo X · Disposizioni speciali](altro/chp_X.md)
 - [art. 57](art-057.md)
 - [Art. 59. · Lavoro stagionale (legge 30 dicembre 1971, n. 1204, art. 2, comma 4)](art-059.md)
+- [Art. 59-bis. · (Lavoro nel settore dello spettacolo).](art-059-bis.md)
 - [Art. 60. · Lavoro a tempo parziale (decreto legislativo 25 febbraio 2000, n. 61, art. 4, comma 2)](art-060.md)
 - [art. 61](art-061.md)
 - [Art. 62. · Lavoro domestico (legge 30 dicembre 1971, n. 1204, articoli 1, 13, 19, 22; legge 8 marzo 2000, n. 53, art. 3)](art-062.md)
